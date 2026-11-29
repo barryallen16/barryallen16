@@ -2,14 +2,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg">
-    <img src="assets/title-light.svg" alt="Hi, I'm Jayadithya - GenAI & Systems Engineer: Tokenizer Infra, Fine-Tuning & Edge ML">
+    <img src="assets/title-light.svg" alt="Hi, I'm Jayadithya - GenAI & Systems Engineer: Tokenizers, Local Agents & ML Serving">
   </picture>
 </div>
 <div>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/row-learning-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/row-learning-light.svg">
-    <img src="assets/row-learning-light.svg" alt="Currently building: Systems Tokenization & Edge Vision Pipelines">
+    <img src="assets/row-learning-light.svg" alt="Currently building: Local Agent Workflows & Fraud Scoring APIs">
   </picture>
 </div>
 <div>
@@ -62,7 +62,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/tools-light.svg">
-    <img src="assets/tools-light.svg" alt="Languages and tools: Rust, Python, PyTorch, LoRA, llama.cpp, Hugging Face, ChromaDB, FastAPI, Docker, Meilisearch, PostgreSQL, SQLite, SQL, uv, Linux, TypeScript, React Native, Expo">
+    <img src="assets/tools-light.svg" alt="Languages and tools: Rust, Python, PyTorch, LoRA, llama.cpp, Hugging Face, LangGraph, MCP, ChromaDB, FastAPI, scikit-learn, Docker, PostgreSQL, SQL, Azure, TypeScript, Next.js, React Native">
   </picture>
 </div>
 <table>

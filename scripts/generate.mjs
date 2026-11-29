@@ -266,7 +266,7 @@ function compactStaticAssets() {
   const hiB = getBounds(hiD);
   const hiShifted = shiftD(hiD, 0, -hiB.minY);
   const F = fonts();
-  const subText = "GenAI & Systems Engineer: Tokenizer Infra, Fine-Tuning & Edge ML";
+  const subText = "GenAI & Systems Engineer: Tokenizers, Local Agents & ML Serving";
   const subPix = textPixels(F.regular, subText, 17, 0, 50);
   const subD = rectsToPath(subPix.rects);
   const subB = getBounds(subD);
@@ -294,7 +294,7 @@ function compactStaticAssets() {
 
   // 3. Bio/Contact Rows (row-learning, row-email, row-projects, row-resume) (vbH = 25):
   const rowConfigs = [
-    ["row-learning", "Currently building: Systems Tokenization & Edge Vision Pipelines", false, "text", 810],
+    ["row-learning", "Currently building: Local Agent Workflows & Fraud Scoring APIs", false, "text", 810],
     ["row-email", "How to reach me: rjayadithya11@gmail.com", true, "accent", 625],
     ["row-projects", "My projects: jayadithya.is-a.dev", true, "accent", 540],
     ["row-resume", "My experience: jayadithya.is-a.dev/resume", true, "accent", 640],
@@ -305,7 +305,7 @@ function compactStaticAssets() {
     let lblShifted, valShifted;
     if (rname === "row-learning") {
       const lblPix = textPixels(F.regular, "Currently building:", 17, 43, 1);
-      const valPix = textPixels(F.regular, "Systems Tokenization & Edge Vision Pipelines", 17, 305, 1);
+      const valPix = textPixels(F.regular, "Local Agent Workflows & Fraud Scoring APIs", 17, 305, 1);
       lblShifted = rectsToPath(lblPix.rects);
       valShifted = rectsToPath(valPix.rects);
     } else {
@@ -345,8 +345,8 @@ function compactStaticAssets() {
   //    Prioritized by engineering moat across 3 tiers (6 badges/row) with Gestalt 4px rhythm.
   const TOOL_TIERS = [
     ["Rust", "Python", "PyTorch", "LoRA", "llama.cpp", "Hugging Face"],
-    ["ChromaDB", "FastAPI", "Docker", "Meilisearch", "PostgreSQL", "SQLite"],
-    ["SQL", "uv", "Linux", "TypeScript", "React Native", "Expo"],
+    ["LangGraph", "MCP", "ChromaDB", "FastAPI", "scikit-learn", "Docker"],
+    ["PostgreSQL", "SQL", "Azure", "TypeScript", "Next.js", "React Native"],
   ];
   const padX = 11, gapX = 8, badgeH = 29, gapY = 7;
   const F_tools = fonts();
